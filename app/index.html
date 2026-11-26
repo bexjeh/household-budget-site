@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hearth &amp; Ledger — Household Budget</title>
+<meta name="description" content="Hearth &amp; Ledger is a household budget planner: track income and spending, set category budgets, watch bills, grow savings goals, and read monthly reports.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<noscript><p style="padding:1rem">Hearth &amp; Ledger needs JavaScript to show your budget. Please enable it and reload.</p></noscript>
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark" aria-hidden="true">⌂</span>
+    <div>
+      <strong class="brand-name">Hearth &amp; Ledger</strong>
+      <span class="brand-tag">The household budget book</span>
+    </div>
+  </div>
+  <nav class="mainnav" aria-label="Main sections">
+    <a href="#/dashboard" data-nav="dashboard">Dashboard</a>
+    <a href="#/transactions" data-nav="transactions">Transactions</a>
+    <a href="#/budgets" data-nav="budgets">Budgets</a>
+    <a href="#/bills" data-nav="bills">Bills</a>
+    <a href="#/goals" data-nav="goals">Savings Goals</a>
+    <a href="#/reports" data-nav="reports">Reports</a>
+  </nav>
+  <div class="month-picker">
+    <label for="monthSelect">Month</label>
+    <select id="monthSelect" aria-label="Budget month"></select>
+  </div>
+</header>
+
+<main id="view" class="view" aria-live="polite"></main>
+
+<footer class="sitefoot">
+  <p>Hearth &amp; Ledger keeps your household money in one place. Figures shown are your own household sample for November 2026 — edit anything, and your changes are saved in this browser.</p>
+  <p><button type="button" id="resetSample" class="linklike">Restore the sample household</button> · <button type="button" id="exportData" class="linklike">Download my data as JSON</button></p>
+</footer>
+
+<script src="data.js" defer></script>
+<script src="state.js" defer></script>
+<script src="charts.js" defer></script>
+<script src="views.js" defer></script>
+<script src="app.js" defer></script>
+</body>
+</html>
